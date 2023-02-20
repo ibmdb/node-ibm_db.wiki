@@ -1,1 +1,1 @@
-Welcome to the node-ibm_db wiki!
+### While you're here, check out https://artbox.ai/ for Cool A.I Art Generation
